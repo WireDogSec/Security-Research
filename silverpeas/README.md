@@ -9,5 +9,5 @@
 | Moderate | GHSA-r9fj-w9jm-v24v | UserCalendar cross-user read |
 | Moderate | GHSA-hfmm-vfgq-fpgq | SSRF via synchronized calendar externalUrl (incl. file: read-and-import) |
 | Moderate | GHSA-3qph-f8g3-q866 | Notification-address IDOR |
-| Moderate | GHSA-v7m9-grmr-v5r3 | POPUP IDOR (fix in 6.5) |
+| Moderate | GHSA-v7m9-grmr-v5r3 | POPUP IDOR (Maintainer stated fixed in 6.5, but fixed it in 6.4.10) |
 | Low | GHSA-8m7r-74mx-jmwm | Rating draft contribution |
